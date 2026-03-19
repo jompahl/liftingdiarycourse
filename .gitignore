@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# claude
+.claude/settings.local.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# clerk configuration (can include secrets)
+/.clerk/
